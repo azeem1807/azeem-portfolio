@@ -70,7 +70,7 @@ export default function BentoAbout() {
               </div>
 
               <h3 className="mt-4 font-heading text-2xl font-bold text-white sm:text-[1.65rem]">
-                Crafting resilient full-stack systems with intuitive UX craft.
+                Full-stack developer &amp; UI/UX designer.
               </h3>
 
               <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
@@ -78,11 +78,10 @@ export default function BentoAbout() {
                 <span className="font-semibold text-white">
                   Mohammad Abdul Azeem
                 </span>
-                , an Information Technology undergraduate at Gayatri Vidya
-                Parishad College of Engineering in Visakhapatnam. My work bridges
-                the gap between clean backend engineering (Node.js, Express,
-                MongoDB, JWT security) and human-centered interface design shaped
-                by HCI research at IIIT Kottayam.
+                , an IT undergrad at GVPCE, Visakhapatnam. I build end-to-end
+                web apps using React, Node.js, Express, MongoDB, and
+                Java—combining solid engineering with user-first design from my
+                UI/UX internship at IIIT Kottayam.
               </p>
 
               <div className="mt-6 flex flex-wrap gap-2">
