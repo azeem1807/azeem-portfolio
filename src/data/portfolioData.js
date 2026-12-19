@@ -84,7 +84,7 @@ export const PROJECTS = [
     description:
       "Centralized event tracking and registrations across 10+ student clubs; engineered 5+ secure Node.js REST APIs; designed MongoDB schemas supporting 100+ active users with responsive Tailwind layouts.",
     codeUrl: "https://github.com/azeem1807",
-    liveUrl: "#projects",
+    liveUrl: "https://clubverse-frontend.onrender.com/",
   },
   {
     id: "ai-movie",
@@ -97,7 +97,7 @@ export const PROJECTS = [
     description:
       "Modular MVC full-stack platform integrating real-time TMDB metadata/trailers and LLM-powered natural language recommendations based on user mood/preferences, secured with JWT & bcrypt authentication and personalized watchlists.",
     codeUrl: "https://github.com/azeem1807",
-    liveUrl: "#projects",
+    liveUrl: "https://cinex-sn6f.onrender.com/",
   },
   {
     id: "openforge",
@@ -110,7 +110,7 @@ export const PROJECTS = [
     description:
       "Active IT departmental portal for registrations and team coordination featuring integrated QR ticket validation for check-ins and instant on-demand certificate generation.",
     codeUrl: "https://github.com/azeem1807",
-    liveUrl: "#projects",
+    liveUrl: "https://open-forge-client.vercel.app/",
   },
 ];
 

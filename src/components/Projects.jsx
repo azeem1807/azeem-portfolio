@@ -10,6 +10,7 @@ import {
   CalendarDays,
   X,
   CheckCircle2,
+  Info,
 } from "lucide-react";
 import SectionHeading from "./SectionHeading";
 import { PROJECTS } from "../data/portfolioData";
@@ -166,15 +167,16 @@ function ProjectTiltCard({ project, index, onInspect }) {
             ))}
           </div>
 
-          <div className="mt-5 flex items-center gap-3">
-            <button
-              type="button"
-              onClick={() => onInspect(project)}
-              className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 px-4 py-2.5 text-xs font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.3),0_8px_22px_-6px_rgba(99,102,241,0.55)] transition-all hover:brightness-110 cursor-pointer"
+          <div className="mt-5 flex items-center gap-2.5">
+            <a
+              href={project.liveUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex flex-1 items-center justify-center gap-1.5 rounded-xl bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 px-4 py-2.5 text-xs font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.3),0_8px_22px_-6px_rgba(99,102,241,0.55)] transition-all hover:brightness-110"
             >
               <ExternalLink className="h-3.5 w-3.5" />
-              <span>Live Overview</span>
-            </button>
+              <span>Live Demo</span>
+            </a>
             <a
               href={project.codeUrl}
               target="_blank"
@@ -184,6 +186,15 @@ function ProjectTiltCard({ project, index, onInspect }) {
               <Github className="h-3.5 w-3.5" />
               <span>Source Code</span>
             </a>
+            <button
+              type="button"
+              onClick={() => onInspect(project)}
+              aria-label={`View details for ${project.title}`}
+              title="Project details"
+              className="glass-pill inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-slate-300 transition-all hover:border-indigo-400/40 hover:bg-indigo-500/10 hover:text-cyan-300 cursor-pointer"
+            >
+              <Info className="h-4 w-4" />
+            </button>
           </div>
         </div>
       </motion.article>
@@ -286,15 +297,24 @@ export default function Projects() {
               ))}
             </div>
 
-            <div className="mt-6 flex justify-end gap-3">
+            <div className="mt-6 flex flex-wrap justify-end gap-3">
               <a
                 href={selectedProject.codeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 px-5 py-2.5 text-xs font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.3)] hover:brightness-110"
+                className="glass-pill inline-flex items-center gap-2 rounded-xl px-4 py-2.5 text-xs font-semibold text-slate-200 transition-all hover:border-indigo-400/40 hover:bg-indigo-500/10 hover:text-white"
               >
                 <Github className="h-4 w-4" />
                 View Repository on GitHub
+              </a>
+              <a
+                href={selectedProject.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 via-violet-500 to-cyan-400 px-5 py-2.5 text-xs font-semibold text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.3)] hover:brightness-110"
+              >
+                <ExternalLink className="h-4 w-4" />
+                Visit Live App
               </a>
             </div>
           </motion.div>
