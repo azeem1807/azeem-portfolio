@@ -1,0 +1,30 @@
+{
+  "name": "azeem-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal portfolio of Mohammad Abdul Azeem — Full-Stack Developer (MERN) & UI/UX Designer showcasing projects, HCI research, and problem-solving milestones. Built with React, Tailwind CSS & Framer Motion.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/azeem1807/azeem-portfolio.git"
+  },
+  "author": "Mohammad Abdul Azeem",
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^12.0.0",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "vite": "^6.0.0"
+  }
+}
